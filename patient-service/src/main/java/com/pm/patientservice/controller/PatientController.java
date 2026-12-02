@@ -6,7 +6,6 @@ import com.pm.patientservice.dto.validators.CreatePatientValidationGroup;
 import com.pm.patientservice.service.PatientService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import jakarta.validation.Valid;
 import jakarta.validation.groups.Default;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -57,6 +56,24 @@ public class PatientController {
         patientService.deletePatient(id);
         return ResponseEntity.noContent().build();
     }
+
+    @GetMapping("/search")
+    @Operation(summary = "Get patient by email")
+    public ResponseEntity<PatientResponseDTO> getPatientByEmail(@RequestParam String email){
+
+        PatientResponseDTO patient = patientService.getPatientByEmail(email);
+        return ResponseEntity.ok(patient);
+    }
+
+    @GetMapping("/search/by-name-email")
+    @Operation(summary = "Get Patient by name and email")
+    public ResponseEntity<PatientResponseDTO> getPatientByNameAndEmail(String name, String email){
+
+        PatientResponseDTO patient = patientService.getPatientByNameAndEmail(name, email);
+        return ResponseEntity.ok(patient);
+
+    }
+
 }
 
 // using swagger open api

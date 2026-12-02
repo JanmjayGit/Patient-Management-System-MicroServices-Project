@@ -1,0 +1,4 @@
+### GET patient by name and email
+GET http://localhost:8084/api/patients/search/by-name-email?name=Isabella Walker&email=isabella.walker@example.com
+Authorization: Bearer {{token}}
+###

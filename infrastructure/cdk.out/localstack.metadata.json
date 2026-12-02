@@ -1,0 +1,1049 @@
+{
+  "/localstack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "aws:cdk:acknowledged-rules",
+      "data": {
+        "CloudFormation-Validate::W3010": "Literal AZs in template are the result of accessing stack.availabilityZones, this is expected and safe"
+      },
+      "trace": [
+        "    ...aws-cdk-lib, jsii runtime...",
+        "    (no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "localstack.template.json"
+    }
+  ],
+  "/localstack/AuthServiceDBHealthCheck": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceDBHealthCheck"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDBHealthCheck": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceDBHealthCheck"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/MskCluster": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MskCluster"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthService": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    }
+  ],
+  "/localstack/BillingService": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsService": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    }
+  ],
+  "/localstack/PatientService": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCB19FA6EB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/IGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCIGW52889755"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/VPCGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCVPCGW4D6B281B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceDB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceDBC6B688BA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceDBB84F9BF9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientManagementCluster/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientManagementCluster98E10F8D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceTask/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceTask82E6680D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceLogGroup34125B38"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthService/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthService3C2B741A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingServiceTask/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceTask30D9C66E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingServiceLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceLogGroupDD61E740"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingService/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceFEB36D90"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsServiceTask/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceTaskC3AFBC47"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsServiceLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceLogGroupBD82F12A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsService/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceCD38C492"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceTask/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceTaskF865B565"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceLogGroup4A5C3809"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientService/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceA65AB800"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1Subnet168DBF84"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1RouteTableC8738102"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1RouteTableAssociation36A9D92E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1DefaultRouteF6B99E00"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib, jsii runtime..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/EIP": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1EIPA254F8A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet1/NATGateway": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet1NATGatewayA15C249D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2Subnet1B826D28"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2RouteTable82CD0286"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2RouteTableAssociation55FF224C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2DefaultRoute663A0C3B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib, jsii runtime..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/EIP": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2EIPB40FAC18"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PublicSubnet2/NATGateway": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPublicSubnet2NATGatewayF8A03B20"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet1Subnet163D92C6"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet1RouteTable33F72F0B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet1RouteTableAssociationE7688EAD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet1DefaultRouteFAF631EB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet2SubnetB6868866"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet2RouteTable3E2BF3E1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet2RouteTableAssociationEA8B8430"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/localstack/PatientsManagementVPC/PrivateSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientsManagementVPCPrivateSubnet2DefaultRoute64360E00"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceDB/SubnetGroup/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceDBSubnetGroupCFE5A552"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceDB/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceDBSecurityGroupBE6D28EB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceDB/Secret/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "localstackAuthServiceDBSecretE93C53FD3fdaad7efa858a3daf9490cf0a702aeb"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDB/SubnetGroup/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceDBSubnetGroupCED49D16"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDB/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceDBSecurityGroup6B97C0E5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDB/Secret/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "localstackPatientServiceDBSecret20E0A9443fdaad7efa858a3daf9490cf0a702aeb"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientManagementCluster/DefaultServiceDiscoveryNamespace/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientManagementClusterDefaultServiceDiscoveryNamespace72C5F264"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceTask/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceTaskTaskRoleE466B974"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceTask/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceTaskExecutionRoleA1258495"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthService/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceSecurityGroup67F2FA7D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingServiceTask/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceTaskTaskRole7A547BBF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingServiceTask/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceTaskExecutionRole11FE8DE2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingService/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceSecurityGroup3783AD35"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsServiceTask/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceTaskTaskRole1ABB10CB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsServiceTask/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceTaskExecutionRoleBAF654B2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsService/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceSecurityGroupBA6AE98A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceTask/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceTaskTaskRole4FB5B4E2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceTask/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceTaskExecutionRole3782903B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientService/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceSecurityGroup547BE1F2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceDB/Secret/Attachment/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceDBSecretAttachmentF30406A9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceDB/Secret/Attachment/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceDBSecretAttachment90D77B03"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AuthServiceTask/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AuthServiceTaskExecutionRoleDefaultPolicyF20AD0D3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/BillingServiceTask/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BillingServiceTaskExecutionRoleDefaultPolicy4F4033C9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/AnalyticsServiceTask/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AnalyticsServiceTaskExecutionRoleDefaultPolicy99868928"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/PatientServiceTask/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PatientServiceTaskExecutionRoleDefaultPolicy3866E91E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ]
+}

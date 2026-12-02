@@ -16,6 +16,8 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.UUID;
 
+import static com.pm.patientservice.mapper.PatientMapper.toDTO;
+
 @Service
 @RequiredArgsConstructor
 public class PatientService {
@@ -50,7 +52,7 @@ public class PatientService {
         // send kafka event to patient
         kafkaProducer.sendEvent(newPatient);
 
-        return PatientMapper.toDTO(newPatient);
+        return toDTO(newPatient);
     }
 
 
@@ -69,7 +71,7 @@ public class PatientService {
          patient.setDateOfBirth(LocalDate.parse(patientRequestDTO.getDateOfBirth()));
 
          Patient updatedPatient = patientRepository.save(patient);
-         return PatientMapper.toDTO(updatedPatient);
+         return toDTO(updatedPatient);
     }
 
     public void deletePatient(UUID id){
@@ -77,4 +79,17 @@ public class PatientService {
     }
 
 
+    public PatientResponseDTO getPatientByEmail(String email) {
+        Patient patient = patientRepository.findPatientByEmail(email)
+                .orElseThrow(() -> new PatientNotFoundException("Patient not found with email: " + email));
+
+        return PatientMapper.toDTO(patient);
+    }
+
+    public PatientResponseDTO getPatientByNameAndEmail(String name, String email) {
+
+        Patient patient = patientRepository.findPatientByNameAndEmail(name,email)
+                .orElseThrow(() -> new PatientNotFoundException("Patient not found with name " + name + " and email " + email));
+        return PatientMapper.toDTO(patient);
+    }
 }

@@ -41,3 +41,10 @@ spring:
               filters:
                 - RewritePath=/api-docs/patients, /v3/api-docs
 
+            # Auth Service Swagger api docs
+            - id: api-docs-auth-service
+              uri: http://auth-service:8085
+              predicates:
+                - Path=/api-docs/auth
+              filters:
+                - RewritePath=/api-docs/auth, /v3/api-docs
