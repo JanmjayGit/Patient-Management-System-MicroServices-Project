@@ -1,0 +1,9 @@
+#!/bin/bash
+
+set -e # Stop the script if anything fails
+aws --endpoint-url=http://localstack:4566 cloudformation deploy \
+    --stack-name patient-management-system \
+    --template-file "./cdk.out/localstack.template.json"
+
+aws --endpoint-url=http://localhost:4566 elbv2 describe-load-balancers \
+    --query "LoadBalancers[0].DNSName" --output text

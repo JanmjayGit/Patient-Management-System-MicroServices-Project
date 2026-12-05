@@ -66,17 +66,17 @@
       "type": "aws:cdk:warning",
       "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     },
@@ -84,17 +84,17 @@
       "type": "aws:cdk:warning",
       "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     }
@@ -104,17 +104,17 @@
       "type": "aws:cdk:warning",
       "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     },
@@ -122,17 +122,17 @@
       "type": "aws:cdk:warning",
       "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     }
@@ -142,17 +142,17 @@
       "type": "aws:cdk:warning",
       "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     },
@@ -160,17 +160,17 @@
       "type": "aws:cdk:warning",
       "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     }
@@ -180,17 +180,17 @@
       "type": "aws:cdk:warning",
       "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     },
@@ -198,17 +198,17 @@
       "type": "aws:cdk:warning",
       "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
       "trace": [
-        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
-        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
-        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
-        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
-        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:63996)",
-        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:53537)",
-        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:233750)",
-        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232607)",
-        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime2662708199584632826/lib/program.js:1:232651)",
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
         "process.processImmediate (node:internal/timers:491:21)"
       ]
     }
@@ -447,6 +447,100 @@
       ]
     }
   ],
+  "/localstack/APIGatewayTaskDefination/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayTaskDefinationC2E3FD9A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayLogGroupCDBB0658"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LoadBalancerDNS": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLoadBalancerDNS7C7318A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/ServiceURL": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceServiceURL95056890"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime, node internals...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/Service": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "Enable the 'circuitBreaker' property to trigger a quicker deployment failure if tasks are failing to start up (without this setting deployments may take up to 3 hours to fail). [ack: @aws-cdk/aws-ecs:shouldUseCircuitBreaker]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:14814)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "new ApplicationLoadBalancedFargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs-patterns/lib/fargate/application-load-balanced-fargate-service.js:1:7416)",
+        "new ApplicationLoadBalancedFargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:3506)",
+        "Annotations.addWarningV2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/annotations.js:1:2194)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/base/base-service.js:1:16436)",
+        "new BaseService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/no-box-stack-traces.js:1:349)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs/lib/fargate/fargate-service.js:1:8083)",
+        "new FargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "new ApplicationLoadBalancedFargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ecs-patterns/lib/fargate/application-load-balanced-fargate-service.js:1:7416)",
+        "new ApplicationLoadBalancedFargateService2 (/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/core/lib/prop-injectable.js:1:861)",
+        "Kernel._Kernel_create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:63996)",
+        "Kernel.create (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:53537)",
+        "KernelHost.processRequest (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:233750)",
+        "KernelHost.run (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232607)",
+        "Immediate._onImmediate (/private/var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-java-runtime11268354237543636473/lib/program.js:1:232651)",
+        "process.processImmediate (node:internal/timers:491:21)"
+      ]
+    }
+  ],
   "/localstack/PatientsManagementVPC/PublicSubnet1/Subnet": [
     {
       "type": "aws:cdk:logicalId",
@@ -455,7 +549,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -469,7 +563,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -483,7 +577,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -497,7 +591,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib, jsii runtime..."
       ]
@@ -537,7 +631,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -551,7 +645,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -565,7 +659,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:287 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -579,7 +673,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:225 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib, jsii runtime..."
       ]
@@ -619,7 +713,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -633,7 +727,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -647,7 +741,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -674,7 +768,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -688,7 +782,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -702,7 +796,7 @@
     {
       "type": "aws:cdk:creationStack",
       "data": [
-        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-HfR8Iw/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
+        ".../var/folders/s2/4633tsxj0r18tc1rckpq1s500000gn/T/jsii-kernel-cUqszS/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:289 in aws-cdk-lib...",
         "Array.forEach (:)",
         "...aws-cdk-lib..."
       ]
@@ -968,6 +1062,58 @@
       ]
     }
   ],
+  "/localstack/APIGatewayTaskDefination/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayTaskDefinationTaskRole66DCD97A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayTaskDefination/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayTaskDefinationExecutionRole6D9A29DD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLBDA2B7609"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/Service/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceA5206149"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
   "/localstack/AuthServiceDB/Secret/Attachment/Resource": [
     {
       "type": "aws:cdk:logicalId",
@@ -1042,6 +1188,97 @@
       "type": "aws:cdk:creationStack",
       "data": [
         "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayTaskDefination/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayTaskDefinationExecutionRoleDefaultPolicyA7C638D2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LB/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLBSecurityGroup8524BFD1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LB/SecurityGroup/to localstackAPIGatewayServiceSecurityGroup37054EEE:8084": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLBSecurityGrouptolocalstackAPIGatewayServiceSecurityGroup37054EEE8084490D02C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LB/PublicListener/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLBPublicListenerD6FA7F47"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/Service/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceSecurityGroup98F3B93B"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/Service/SecurityGroup/from localstackAPIGatewayServiceLBSecurityGroup32B4CA42:8084": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceSecurityGroupfromlocalstackAPIGatewayServiceLBSecurityGroup32B4CA428084BE140A38"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/localstack/APIGatewayService/LB/PublicListener/ECSGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "APIGatewayServiceLBPublicListenerECSGroupF9D8CC70"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib, jsii runtime...",
         "(no user code in 10 frames, use --stack-trace-limit to capture more)"
       ]
     }
