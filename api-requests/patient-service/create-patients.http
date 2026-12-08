@@ -1,12 +1,13 @@
 ### create a new Patient entity
-POST http://localhost:8081/patients
+POST http://localhost:8084/patients
 Content-Type: application/json
+Authorization: Bearer {{token}}
 
 {
-  "name": "yugal Prajapati kafka test",
+  "name": "Notification Service test",
   "address": "Bengaluru",
   "dateOfBirth": "1992-08-07",
-  "email": "yugalkafkaconsumertest@gmail.com",
+  "email": "notification@gmail.com",
   "registeredDate": "2027-10-30"
 }
 

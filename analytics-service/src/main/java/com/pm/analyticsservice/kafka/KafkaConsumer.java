@@ -7,6 +7,7 @@ import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
 import patients.events.PatientEvent;
 
+
 @Service
 public class KafkaConsumer {
 

@@ -22,3 +22,19 @@ Content-Type: application/json
 }
 
 > {% client.global.set("token", response.body.token) %}
+
+
+### create a new Patient entity
+POST http://localhost:8084/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Notification Service test",
+  "address": "Bengaluru",
+  "dateOfBirth": "1992-08-07",
+  "email": "notification@gmail.com",
+  "registeredDate": "2027-10-30"
+}
+
+###
