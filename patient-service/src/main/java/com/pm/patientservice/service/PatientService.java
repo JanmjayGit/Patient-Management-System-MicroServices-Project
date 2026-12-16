@@ -37,6 +37,12 @@ public class PatientService {
         return patientResponseDTOs;
     }
 
+    // added later
+    public PatientResponseDTO getPatientById(UUID id) {
+        Patient patient = patientRepository.findById(id)
+                .orElseThrow(() -> new PatientNotFoundException("Patient not found ID: " + id));
+        return toDTO(patient);
+    }
 
     public PatientResponseDTO createPatients(PatientRequestDTO patientRequestDTO){
 

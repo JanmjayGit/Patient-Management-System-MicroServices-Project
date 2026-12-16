@@ -30,6 +30,13 @@ public class PatientController {
         return ResponseEntity.ok().body(patients);
     }
 
+    // added later
+    @GetMapping("/{id}")
+    @Operation(summary = "Get Patient by ID")
+    public ResponseEntity<PatientResponseDTO> getPatientById(@PathVariable UUID id) {
+        return ResponseEntity.ok(patientService.getPatientById(id));
+    }
+
     @PostMapping
     @Operation(summary = "Create a new Patient")
     public ResponseEntity<PatientResponseDTO> createPatient(

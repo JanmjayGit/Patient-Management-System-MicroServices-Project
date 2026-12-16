@@ -48,3 +48,15 @@ spring:
                 - Path=/api-docs/auth
               filters:
                 - RewritePath=/api-docs/auth, /v3/api-docs
+
+
+            # Appointment Service
+            # http://localhost:8084/api/appointments
+            # API gateway -> http://appointment-service:8087/appointments
+            - id: appointment-service-route
+              uri: http://appointment-service:8087
+              predicates:
+                - Path=/api/appointments,/api/appointments/**
+              filters:
+                - StripPrefix=1
+                - JwtValidation
